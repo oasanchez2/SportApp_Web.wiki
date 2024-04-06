@@ -15,4 +15,4 @@ Integrantes del Equipo
 SportApp es una plataforma integral para deportistas no profesionales que se enfoca en salud y bienestar. Permite registrar perfiles deportivos y alimenticios, gestionar productos y servicios, y recibir recordatorios de ingesta y eventos deportivos. También monitorea parámetros de salud durante el ejercicio y ofrece seguimiento post-entrenamiento. Se integra con aplicaciones de registro deportivo, proporciona tableros de control con indicadores clave y facilita la agenda de sesiones con deportólogos. Con SportApp, los usuarios pueden planificar entrenamientos y nutrición de manera eficiente, mejorando así su rendimiento y bienestar.
 
 
-Enlace a Sprint 1 Jira: [Jira]( https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2)
+**Enlace a Sprint 1 Jira**: [Jira]( https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2)
