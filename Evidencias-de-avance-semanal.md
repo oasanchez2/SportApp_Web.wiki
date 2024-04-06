@@ -8,6 +8,10 @@ _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/ji
 
 ## Velocity chart 
 
+La gráfica nos muestra que de el total de puntos de historia 26 para el primer Sprint se cumplieron x. 
+
+_Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/reports/velocity-chart)
+
 ## Value chart  
 
 ## Tablero del Proyecto 
