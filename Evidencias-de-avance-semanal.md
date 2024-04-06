@@ -1,5 +1,7 @@
 ## Burndown chart
 
+La Gráfica de trabajo pendiente 
+
 ## Velocity chart 
 
 ## Value chart  
