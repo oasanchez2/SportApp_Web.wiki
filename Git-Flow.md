@@ -4,10 +4,10 @@
 ### Repositorios
 ---
 
-|Nombre   |Ubicación (url/directorio)   |Propósito   |
-|---|---|---|
-|Repositorio backend  |[https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202311-Backend-Grupo19](Backend)  |El proposito de este repositorio es el de trabajar de manera distribuida el codigo fuente para el api de la aplicación "En forma"  |
-|Repositorio backend  |[https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202311-Frontend-Grupo19](Frontend)  |El proposito de este repositorio es el de trabajar de manera distribuida el codigo fuente para la pagina web de la aplicación "En forma"  |
+|Nombre Repositorio backend   |Ubicación (url/directorio)   |
+|---|---|
+|Eventos | | 
+|Repositorio backend  | |
 
   
 ### Ramas
