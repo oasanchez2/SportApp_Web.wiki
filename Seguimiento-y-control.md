@@ -1,14 +1,4 @@
 ## GitFlow base
-
-
-### Repositorios
----
-
-|Nombre Repositorio backend   |Ubicación (url/directorio)   |
-|---|---|
-|Eventos | | 
-|Repositorio backend  | |
-
   
 ### Ramas
 ---
