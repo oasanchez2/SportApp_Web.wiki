@@ -10,6 +10,16 @@ Integrantes del Equipo
 | Oscar Sanchez | [oa.sanchez2@uniandes.edu.co](mailto:oa.sanchez2@uniandes.edu.co)| Developer|
 | Leidy Beltrán| [lt.beltranr1@uniandes.edu.co](mailto:lt.beltranr1@uniandes.edu.co)| Developer|
 
+### Repositorios
+---
+
+|Nombre Repositorio| Descripción |Ubicación (url/directorio)   |
+|---|---|---|
+|Web-SportApp_Web|Repositorio Web front| https://github.com/oasanchez2/SportApp_Web| 
+|Movil-sportapp_movil|Repositorio Movil|https://github.com/slozano95/sportapp_movil/tree/main |
+|Backend-SportApp_EjerciciosService|Repositorio microservicios ejercicios|https://github.com/oasanchez2/SportApp_EjerciciosService|
+|Backend-SportApp_EntrenamientoService|Repositorio microservicios entrenamientos |https://github.com/oasanchez2/SportApp_EntrenamientoService|
+
 ## Contexto del Problema
 
 SportApp es una plataforma integral para deportistas no profesionales que se enfoca en salud y bienestar. Permite registrar perfiles deportivos y alimenticios, gestionar productos y servicios, y recibir recordatorios de ingesta y eventos deportivos. También monitorea parámetros de salud durante el ejercicio y ofrece seguimiento post-entrenamiento. Se integra con aplicaciones de registro deportivo, proporciona tableros de control con indicadores clave y facilita la agenda de sesiones con deportólogos. Con SportApp, los usuarios pueden planificar entrenamientos y nutrición de manera eficiente, mejorando así su rendimiento y bienestar.
