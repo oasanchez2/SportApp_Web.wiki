@@ -35,3 +35,4 @@ _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/ji
 
 
 ## Enlace Video con evidencias 
+[Video](https://uniandes.voicethread.com/share/27896832/)
