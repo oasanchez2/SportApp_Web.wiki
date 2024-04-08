@@ -25,6 +25,7 @@ _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/ji
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/33f75aa9-d453-4034-9ae9-85e90811a22d)
 
+_Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/reports/burndown-chart?sprint=2&estimate=field_customfield_10036)
 ## Tablero del Proyecto 
 
 https://github.com/users/slozano95/projects/1
