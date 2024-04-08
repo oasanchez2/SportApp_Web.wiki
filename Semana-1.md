@@ -23,6 +23,11 @@ _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/ji
 
 ## Value chart  
 
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/33f75aa9-d453-4034-9ae9-85e90811a22d)
+
 ## Tablero del Proyecto 
+
+https://github.com/users/slozano95/projects/1
+
 
 ## Enlace Video con evidencias 
