@@ -28,7 +28,7 @@ _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/ji
 _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/reports/burndown-chart?sprint=2&estimate=field_customfield_10036)
 ## Tablero del Proyecto 
 
-https://github.com/users/slozano95/projects/1
+[Tablero](https://github.com/users/slozano95/projects/1)
 
 
 ## Enlace Video con evidencias 
