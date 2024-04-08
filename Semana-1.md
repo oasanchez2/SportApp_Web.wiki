@@ -1,11 +1,8 @@
-## Enlace a Sprint 1:
-[Jira]( https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2)
-
 ## Integración Continua
 
-Evidencias OJO PANTALLAZOS
+<img width="1512" alt="image" src="https://github.com/oasanchez2/SportApp_Web/assets/5178713/3c6b7efd-46bc-4ab8-8a97-06ad20859d0c">
 
-
+<img width="1512" alt="image" src="https://github.com/oasanchez2/SportApp_Web/assets/5178713/1910abfc-cb65-449f-bfe5-7b7d985657aa">
 
 
 
