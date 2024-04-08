@@ -1,3 +1,6 @@
+## Enlace a Sprint 1:
+[Jira]( https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2)
+
 ## Integración Continua
 
 Evidencias OJO PANTALLAZOS
