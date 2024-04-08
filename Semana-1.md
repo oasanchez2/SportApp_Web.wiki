@@ -13,6 +13,7 @@ La Gráfica de trabajo pendiente nos muestra que dado que la linea roja esta por
 De acuerdo a la línea roja por encima del promedio, que observamos en la gráfica de trabajo pendiente nos dice que nos encontramos más demorados de lo habitual, siguiendo el concepto de "espejo" en Scrum. Es crucial que nuestro equipo valide internamente lo que está sucediendo, especialmente si las Historias de Usuario (HU) son considerablemente extensas. Además, al no mostrar la gráfica que estamos por debajo del promedio, es evidente que no disponemos de un exceso de tiempo.
 
 _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/reports/burndown-chart?sprint=2)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/d7ecb71b-4557-4487-acf0-ea73e4e21987)
 
 ## Velocity chart 
 
