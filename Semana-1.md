@@ -17,7 +17,7 @@ _Enlace al informe en Jira_ [Jira](https://uniandes-ltbeltranr1.atlassian.net/ji
 
 ## Velocity chart 
 
-La gráfica nos muestra que de el total de puntos de historia 26 para el primer Sprint se cumplieron 0. 
+La gráfica nos muestra que de el total de puntos de historia comprometidas son 26 para el primer Sprint se cumplieron 0 para la semana 1 dado que se realizo toda la implementación de los ambientes e inicio de esquemas para la solución de cada una de las historias de usuario comprometidas. 
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/77022d38-c904-432d-a0bf-5f9403e3796b)
 
