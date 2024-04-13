@@ -1,17 +1,17 @@
-## Evidencias de avance DevOps
-Commits / pullrequest (10 puntos) 
-o	Flujo de trabajo y estrategia de versionamiento  (5 puntos) 
-o	Ejecución de pruebas  (10 puntos) 
-o	Peer review (opcional) 
-o	Revisión automática de código (opcional) 
-•	Evidencias de cierre sprint (30 puntos) 
-o	Burndown chart (5 puntos) 
-o	Velocity chart (5 puntos) 
-o	Value chart (5 puntos) 
-o	Releaseburndown chart (5 puntos) 
-o	Codecoverage chart (5 puntos) 
-o	Retrospectiva (5 puntos) 
-•	Historias de usuario detalladas del Sprint 2 (20 puntos) 
-o	Detalle de las historias de usuario del Spint 2 (20 puntos) 
-•	Tablero del Proyecto (10 puntos) 
-•	Video con evidencias incluido funcionalidad (15 puntos) 
+# Evidencias de Avance DevOps
+#### Commits / pullrequest
+#### Flujo de trabajo y estrategia de versionamiento
+#### Ejecución de pruebas
+#### Peer review (opcional) 
+#### Revisión automática de código (opcional) 
+# Evidencias de cierre sprint
+#### Burndown chart 
+#### Velocity chart 
+#### Value chart
+#### Releaseburndown chart 
+#### Codecoverage chart
+#### Retrospectiva
+# Historias de usuario detalladas del Sprint 2 
+#### Detalle de las historias de usuario del Spint 2
+# Tablero del Proyecto
+# Video con evidencias incluido funcionalidad 
