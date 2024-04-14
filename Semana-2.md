@@ -13,6 +13,7 @@
 - Codecoverage chart
 - Retrospectiva
 # Historias de Usuario Detalladas del Sprint 2 
-- Detalle de las historias de usuario del Spint 2
+- Detalle de las historias de usuario del Spint 2 [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?epics=visible)
 # Tablero del Proyecto
+- [Link](https://github.com/users/slozano95/projects/1)
 # Video con Evidencias Incluido Funcionalidad 
