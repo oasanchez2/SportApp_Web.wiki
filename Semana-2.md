@@ -34,11 +34,11 @@
 
 - Releaseburndown chart 
 - Codecoverage chart
-  - Movil
+  - Codecoverage Movil
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/2e52f05b-d12f-4efe-89aa-746e108405e7)
-  - Web
-
+  - Codecoverage Web
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/206147b5-c4a3-4678-b96d-289ec4fff2f2)
 
 - Retrospectiva
 # Historias de Usuario Detalladas del Sprint 2 
