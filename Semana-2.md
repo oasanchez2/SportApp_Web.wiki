@@ -26,7 +26,7 @@
 - Burndown chart 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/ea43ae6e-b15e-481d-ba56-798c10153804)
 - Velocity chart: 
-  Este grafica evidencias 3 puntos mas debido a que en la HU GRAD-12 al colocal el valor de negocio se modifico el campo de StoriPoint
+  Esta gráfica muestra un aumento de 3 puntos, lo cual se atribuye a la modificación del campo de Story Points al colocar el valor de negocio en la Historia de Usuario GRAD-12.
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/e7b0e12c-d1b6-452d-98ad-dcba84f56586)
 - Value chart
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/5b3b7ec6-a9c6-4eb1-80f5-dd76dc97edc1)
