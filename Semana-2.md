@@ -6,6 +6,12 @@
 - Flujo de trabajo y estrategia de versionamiento
 [Flujo de Trabajo](https://github.com/oasanchez2/SportApp_Web/wiki/Seguimiento-y-control)
   - Evidencias Flujo de Trabajo
+    - Web
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/e39c0fad-9fd0-479d-93a0-4dbeaa555cf7)
+    - Movil
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/e862c5e7-3c44-4017-863a-ae20f1b269e9)
+
 
 
 - Ejecución de pruebas
