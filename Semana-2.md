@@ -44,6 +44,9 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/206147b5-c4a3-4678-b96d-289ec4fff2f2)
 
 - Retrospectiva
+[link](https://miro.com/app/board/uXjVMQxv1EE=/)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/a28fc982-9ec3-416d-b57a-77f5a341b18e)
+
 # Historias de Usuario Detalladas del Sprint 2 
 - Detalle de las historias de usuario del Spint 2 [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?epics=visible)
 # Tablero del Proyecto
