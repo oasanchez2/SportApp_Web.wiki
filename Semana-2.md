@@ -11,7 +11,6 @@
     - Movil
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/e862c5e7-3c44-4017-863a-ae20f1b269e9)
-
     - Service Ejercicios
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/dae37f66-ef58-4a6b-bc25-6b97cdef9c5d)
