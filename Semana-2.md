@@ -33,6 +33,9 @@
 
 
 - Releaseburndown chart 
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/3ea2344e-02b9-401f-80e6-a7810e6518c1)
+
 - Codecoverage chart
   - Codecoverage Movil
 
