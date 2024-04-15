@@ -52,3 +52,4 @@
 # Tablero del Proyecto
 - [Link](https://github.com/users/slozano95/projects/1)
 # Video con Evidencias Incluido Funcionalidad 
+- [Video Sprint 1](https://uniandes.voicethread.com/share/27930242/)
