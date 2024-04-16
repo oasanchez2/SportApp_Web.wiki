@@ -13,12 +13,12 @@ Integrantes del Equipo
 ### Repositorios
 ---
 
-|Nombre Repositorio| Descripción |Ubicación (url/directorio)   |
-|---|---|---|
-|Web-SportApp_Web|Repositorio Web front| https://github.com/oasanchez2/SportApp_Web| 
-|Movil-sportapp_movil|Repositorio Movil|https://github.com/slozano95/sportapp_movil/tree/main |
-|Backend-SportApp_EjerciciosService|Repositorio microservicios ejercicios|https://github.com/oasanchez2/SportApp_EjerciciosService|
-|Backend-SportApp_EntrenamientoService|Repositorio microservicios entrenamientos |https://github.com/oasanchez2/SportApp_EntrenamientoService|
+|Nombre Repositorio| Descripción |Ubicación (url/directorio)   | Puerto |
+|---|---|---|---|
+|Web-SportApp_Web|Repositorio Web front| https://github.com/oasanchez2/SportApp_Web| 80|
+|Movil-sportapp_movil|Repositorio Movil|https://github.com/slozano95/sportapp_movil/tree/main | |
+|Backend-SportApp_EjerciciosService|Repositorio microservicios ejercicios|https://github.com/oasanchez2/SportApp_EjerciciosService| 5001|
+|Backend-SportApp_EntrenamientoService|Repositorio microservicios entrenamientos |https://github.com/oasanchez2/SportApp_EntrenamientoService| 5000|
 
 ## Contexto del Problema
 
