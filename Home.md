@@ -19,6 +19,7 @@ Integrantes del Equipo
 |Movil-sportapp_movil|Repositorio Movil|https://github.com/slozano95/sportapp_movil/tree/main | |
 |Backend-SportApp_EjerciciosService|Repositorio microservicios ejercicios|https://github.com/oasanchez2/SportApp_EjerciciosService| 5001|
 |Backend-SportApp_EntrenamientoService|Repositorio microservicios entrenamientos |https://github.com/oasanchez2/SportApp_EntrenamientoService| 5000|
+|Backend-SportApp_EventosService|Repositorio microservicios eventos |https://github.com/oasanchez2/SportApp_EventosService| 5002|
 
 ## Contexto del Problema
 
