@@ -24,7 +24,7 @@ Integrantes del Equipo
 |Nombre | Descripción |Ubicación (url/directorio)   | Puerto |
 |---|---|---|---|
 |AWS|Base de datost| | |
-|FRONT|t| | |
+|FRONT ejercicio|[t](http://sportapp-miso.s3-website-us-east-1.amazonaws.com/)| | |
 |Colletion|| | |
 
 ## Contexto del Problema
