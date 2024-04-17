@@ -21,6 +21,12 @@ Integrantes del Equipo
 |Backend-SportApp_EntrenamientoService|Repositorio microservicios entrenamientos |https://github.com/oasanchez2/SportApp_EntrenamientoService| 5000|
 |Backend-SportApp_EventosService|Repositorio microservicios eventos |https://github.com/Paolaafb22/SportApp_EventoService| 5002|
 
+|Nombre | Descripción |Ubicación (url/directorio)   | Puerto |
+|---|---|---|---|
+|AWS|Base de datost| | |
+|FRONT|t| | |
+|Colletion|| | |
+
 ## Contexto del Problema
 
 SportApp es una plataforma integral para deportistas no profesionales que se enfoca en salud y bienestar. Permite registrar perfiles deportivos y alimenticios, gestionar productos y servicios, y recibir recordatorios de ingesta y eventos deportivos. También monitorea parámetros de salud durante el ejercicio y ofrece seguimiento post-entrenamiento. Se integra con aplicaciones de registro deportivo, proporciona tableros de control con indicadores clave y facilita la agenda de sesiones con deportólogos. Con SportApp, los usuarios pueden planificar entrenamientos y nutrición de manera eficiente, mejorando así su rendimiento y bienestar.
