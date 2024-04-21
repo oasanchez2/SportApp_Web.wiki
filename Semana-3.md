@@ -13,11 +13,12 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/49ece258-4def-4864-832a-e92973f8ac9c)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/64b66a75-8a20-4538-8fc3-bb621152d2d7)
 
-- Flujo de trabajo y estrategia de versionamiento (10 puntos) 
-- Ejecución de pruebas  (10 puntos) 
-# Evidencias de avance semanal (15 puntos) 
-- Burndown chart (5 puntos) 
-- Velocity chart (5 puntos) 
-- Value chart (5 puntos) 
-- Tablero del Proyecto (15 puntos) 
+- Flujo de trabajo y estrategia de versionamiento
+- Ejecución de pruebas  
+# Evidencias de avance semanal
+- Burndown chart 
+- Velocity chart 
+- Value chart  
+- Tablero del Proyecto 
+  [Link](https://github.com/users/slozano95/projects/1/views/1)
 - Video con evidencias (15 puntos)
