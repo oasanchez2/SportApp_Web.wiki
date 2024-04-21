@@ -1,5 +1,6 @@
 # Configuración del ambiente de trabajo DevOps
-- Parametrización de integración continua / despliegue continuo
+- Parametrización de integración continua / despliegue continuo [Link](https://github.com/oasanchez2/SportApp_Web/actions/workflows/deploy.yml)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/9eff377a-76bb-4d93-af43-fb5ae7c7803c)
 
 - Sprint Backlog y asignación por integrante [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/2a1f0d5e-643d-4208-ba6b-ede7f4732b86)
