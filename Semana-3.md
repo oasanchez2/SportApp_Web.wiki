@@ -17,8 +17,11 @@
   - Web
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/305afab7-7490-455b-b406-e5105438e9d6)
   - Movil
-
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/be2dab19-2cfb-43d2-87f2-baf3bf98f7dd)
 - Ejecución de pruebas  
+![WhatsApp Image 2024-04-21 at 19 22 14_5a354bbf](https://github.com/oasanchez2/SportApp_Web/assets/111309600/0e48a6f2-70ef-4856-9029-dd7f02e4790b)
+![WhatsApp Image 2024-04-21 at 19 22 43_d5b1154a](https://github.com/oasanchez2/SportApp_Web/assets/111309600/9dbbdfc9-d46e-4900-82a9-4dd4f4fa20e2)
+
 # Evidencias de avance semanal
 - Burndown chart 
 - Velocity chart 
