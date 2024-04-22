@@ -23,9 +23,11 @@
 ![WhatsApp Image 2024-04-21 at 19 22 43_d5b1154a](https://github.com/oasanchez2/SportApp_Web/assets/111309600/9dbbdfc9-d46e-4900-82a9-4dd4f4fa20e2)
 
 # Evidencias de avance semanal
-- Burndown chart 
+- Burndown chart
+
 ![WhatsApp Image 2024-04-21 at 19 36 29_9ad1393a](https://github.com/oasanchez2/SportApp_Web/assets/111309600/1f520df1-e526-462f-86db-45a143d42070)
 - Velocity chart 
+
 ![WhatsApp Image 2024-04-21 at 19 34 19_9b97bfbc](https://github.com/oasanchez2/SportApp_Web/assets/111309600/f4f49e23-b523-474e-a8fe-c1272b58ade0)
 
 - Value chart  
