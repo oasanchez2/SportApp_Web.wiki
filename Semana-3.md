@@ -34,6 +34,8 @@
 ![WhatsApp Image 2024-04-21 at 19 34 19_9b97bfbc](https://github.com/oasanchez2/SportApp_Web/assets/111309600/f4f49e23-b523-474e-a8fe-c1272b58ade0)
 
 - Value chart  
+![WhatsApp Image 2024-04-21 at 20 04 37_dad7be26](https://github.com/oasanchez2/SportApp_Web/assets/111309600/d001ad15-83bb-4e8f-89e6-54ea02e165ce)
+
 - Tablero del Proyecto 
   [Link](https://github.com/users/slozano95/projects/1/views/1)
 - Video con evidencias (15 puntos)
