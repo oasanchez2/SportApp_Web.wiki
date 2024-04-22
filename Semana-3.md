@@ -14,6 +14,9 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/64b66a75-8a20-4538-8fc3-bb621152d2d7)
 
 - Flujo de trabajo y estrategia de versionamiento
+  - Web
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/305afab7-7490-455b-b406-e5105438e9d6)
+
 - Ejecución de pruebas  
 # Evidencias de avance semanal
 - Burndown chart 
