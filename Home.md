@@ -21,6 +21,8 @@ Integrantes del Equipo
 |Backend-SportApp_EntrenamientoService|Repositorio microservicios entrenamientos |https://github.com/oasanchez2/SportApp_EntrenamientoService| 5000|
 |Backend-SportApp_EventosService|Repositorio microservicios eventos |https://github.com/Paolaafb22/SportApp_EventoService| 5002|
 |Backend-SportApp_SociosService|Repositorio microservicios socios |https://github.com/oasanchez2/SportApp_SociosService| 5003|
+|Backend-SportApp_DeportistaServices|Repositorio microservicios deportistas|https://github.com/oasanchez2/SportApp_DeportistaServices| 5004|
+
 
 |Nombre | Enlace | 
 |---|---|
