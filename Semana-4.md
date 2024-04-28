@@ -37,21 +37,22 @@
 * Escenarios Datos aleatorios
 
 Los escenarios de prueba se dividen en dos grupos: 
-o	Nuevo Entrenamiento - Escenarios Negativos: Comprende los escenarios F004.1.EA hasta F004.5.EA, los cuales verifican casos de error o validaciones negativas al ingresar datos en el formulario de nuevo entrenamiento.
-o	Nuevo Entrenamiento - Escenario Positivo: Comprende los escenarios F004.6.EA hasta F004.9.EA, los cuales verifican el comportamiento esperado o casos de éxito al ingresar datos en el formulario de nuevo entrenamiento.
+*	Nuevo Entrenamiento - Escenarios Negativos: Comprende los escenarios F004.1.EA hasta F004.5.EA, los cuales verifican casos de error o validaciones negativas al ingresar datos en el formulario de nuevo entrenamiento.
+*	Nuevo Entrenamiento - Escenario Positivo: Comprende los escenarios F004.6.EA hasta F004.9.EA, los cuales verifican el comportamiento esperado o casos de éxito al ingresar datos en el formulario de nuevo entrenamiento.
 Los escenarios negativos cubren aspectos como: 
-o	No permitir nombres vacíos (F004.1.EA)
-o	No permitir fechas anteriores a la fecha actual (F004.2.EA)
-o	No permitir repeticiones negativas (F004.3.EA)
-o	No permitir ingresar texto en el campo de repeticiones (F004.4.EA)
-o	No permitir agregar ejercicio sin seleccionar uno de la lista (F004.5.EA)
+*	No permitir nombres vacíos (F004.1.EA)
+*	No permitir fechas anteriores a la fecha actual (F004.2.EA)
+*	No permitir repeticiones negativas (F004.3.EA)
+*	No permitir ingresar texto en el campo de repeticiones (F004.4.EA)
+*	No permitir agregar ejercicio sin seleccionar uno de la lista (F004.5.EA)
 Los escenarios positivos cubren aspectos como: 
-o	Seleccionar un ejercicio de la lista por índice (F004.6.EA)
-o	Permitir nombres con longitud igual a 255 caracteres (F004.7.EA)
-o	Permitir ingresar números positivos en el campo "Número repeticiones" (F004.8.EA)
-o	Permitir seleccionar fechas correspondientes a la fecha actual o futuras (F004.9.EA)
-*La ejecución de las pruebas tomó un tiempo total de 47 segundos.
-*Las pruebas se ejecutaron en un navegador Electron 118 en modo headless (sin interfaz gráfica) y en un entorno de Node.js v20.9.0.
+*	Seleccionar un ejercicio de la lista por índice (F004.6.EA)
+*	Permitir nombres con longitud igual a 255 caracteres (F004.7.EA)
+*	Permitir ingresar números positivos en el campo "Número repeticiones" (F004.8.EA)
+*	Permitir seleccionar fechas correspondientes a la fecha actual o futuras (F004.9.EA)
+
+***La ejecución de las pruebas tomó un tiempo total de 47 segundos.
+****Las pruebas se ejecutaron en un navegador Electron 118 en modo headless (sin interfaz gráfica) y en un entorno de Node.js v20.9.0.
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/abd91a5f-6214-43b4-adbc-33cc8900b752)
 
