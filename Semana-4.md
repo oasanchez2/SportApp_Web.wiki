@@ -56,7 +56,9 @@ Los escenarios positivos cubren aspectos como:
 
 * Documento con escenarios  de pruebas E2E siguiendo la estructura GIVE-THEN WHEN.
 
-[Link](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/[inventario-pruebas-exploratorias.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=JlIp5s)?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=JlIp5s)
+[Link](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/[inventario-pruebas-exploratorias.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=DSUiP3)?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=DSUiP3)
+
+https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/[inventario-pruebas-exploratorias.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=DSUiP3)?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=DSUiP3
 
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/abd91a5f-6214-43b4-adbc-33cc8900b752)
