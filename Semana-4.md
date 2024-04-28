@@ -10,7 +10,7 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/def677c7-3dc7-4d80-87db-63f28c953477)
 
 - Flujo de trabajo y estrategia de versionamiento  
-  [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?epics=visible)
+ 
 - Ejecución de pruebas
 
 # Evidencias de cierre sprint
@@ -24,13 +24,13 @@
 
 # Historias de usuario detalladas del Sprint 3
 
-- Detalle de las historias de usuario del Sprint 3
+- Detalle de las historias de usuario del Sprint 3  [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?epics=visible)
 
 # Tablero del Proyecto
   [Link](https://github.com/users/slozano95/projects/1)
 
 # Video con evidencias incluido funcionalidad 
-
+  
 
 # Escenarios de pruebas ejecutados
 
