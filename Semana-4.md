@@ -9,7 +9,8 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/8f38a3bf-3d0c-4671-a2fb-9d3a09f4eedc)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/def677c7-3dc7-4d80-87db-63f28c953477)
 
-- Flujo de trabajo y estrategia de versionamiento
+- Flujo de trabajo y estrategia de versionamiento  
+  [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?epics=visible)
 - Ejecución de pruebas
 
 # Evidencias de cierre sprint
