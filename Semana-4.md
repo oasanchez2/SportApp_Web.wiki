@@ -26,6 +26,7 @@
 - Detalle de las historias de usuario del Sprint 3
 
 # Tablero del Proyecto
+  [Link](https://github.com/users/slozano95/projects/1)
 
 # Video con evidencias incluido funcionalidad 
 
