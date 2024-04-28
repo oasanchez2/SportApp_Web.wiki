@@ -51,8 +51,13 @@ Los escenarios positivos cubren aspectos como:
 *	Permitir ingresar números positivos en el campo "Número repeticiones" (F004.8.EA)
 *	Permitir seleccionar fechas correspondientes a la fecha actual o futuras (F004.9.EA)
 
-***La ejecución de las pruebas tomó un tiempo total de 47 segundos.
-****Las pruebas se ejecutaron en un navegador Electron 118 en modo headless (sin interfaz gráfica) y en un entorno de Node.js v20.9.0.
+* La ejecución de las pruebas tomó un tiempo total de 47 segundos.
+* Las pruebas se ejecutaron en un navegador Electron 118 en modo headless (sin interfaz gráfica) y en un entorno de Node.js v20.9.0.
+
+* Documento con escenarios  de pruebas E2E siguiendo la estructura GIVE-THEN WHEN
+[Link](
+https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/[inventario-pruebas-exploratorias.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=ecNhSH)?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=ecNhSH)
+
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/abd91a5f-6214-43b4-adbc-33cc8900b752)
 
