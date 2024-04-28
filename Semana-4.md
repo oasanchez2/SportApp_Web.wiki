@@ -35,5 +35,9 @@
 # Escenarios de pruebas ejecutados
 
 * Escenarios Datos aleatorios
-* Escenarios VRT
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/908e67e6-7344-48c6-a08d-f34777a07760)
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/cf9bc336-92e6-42a8-a9fb-e2ea3dde5c05)
+
+
 
