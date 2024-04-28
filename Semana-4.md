@@ -1,39 +1,28 @@
-Evidencias de avance DevOps
+# Evidencias de avance DevOps
 
-Commits / pull request (10 puntos) 
+- Commits / pull request
+- Flujo de trabajo y estrategia de versionamiento
+- Ejecución de pruebas
 
-Flujo de trabajo y estrategia de versionamiento  (5 puntos) 
+# Evidencias de cierre sprint
 
-Ejecución de pruebas  (10 puntos) 
+- Burndown chart 
+- Velocity chart
+- Value chart 
+- Release burndown chart
+- Code coverage chart 
+- Retrospectiva
 
-Peer review (opcional) 
+# Historias de usuario detalladas del Sprint 3
 
-Revisión automática de código (opcional) 
+- Detalle de las historias de usuario del Sprint 3
 
-Evidencias de cierre sprint (30 puntos) 
+# Tablero del Proyecto
 
-Burndown chart (5 puntos) 
-
-Velocity chart (5 puntos) 
-
-Value chart (5 puntos) 
-
-Release burndown chart (5 puntos) 
-
-Code coverage chart (5 puntos) 
-
-Retrospectiva (5 puntos) 
-
-Historias de usuario detalladas del Sprint 3 (20 puntos) 
-
-Detalle de las historias de usuario del Sprint 3 (20 puntos) 
-
-Tablero del Proyecto (10 puntos) 
-
-Video con evidencias incluido funcionalidad (15 puntos) 
+# Video con evidencias incluido funcionalidad 
 
 
-### Escenarios de pruebas ejecutados
+# Escenarios de pruebas ejecutados
 
 * Escenarios Datos aleatorios
 * Escenarios VRT
