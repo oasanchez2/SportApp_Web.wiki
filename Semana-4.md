@@ -32,6 +32,9 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/4f2163cf-2b6d-43af-9628-591839d46600)
 
 - Code coverage chart 
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/4bf73342-660c-4780-ab00-b18bbb4bcb99)
+
 - Retrospectiva
 
 # Historias de usuario detalladas del Sprint 3
