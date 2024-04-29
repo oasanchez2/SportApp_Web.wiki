@@ -25,7 +25,7 @@
 
 - Value chart
 
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/b6375c14-80f6-4bb5-b708-829843855946)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/e3c9db3e-d8c1-44ee-9425-bd7beeaa9714)
  
 - Release burndown chart
 
