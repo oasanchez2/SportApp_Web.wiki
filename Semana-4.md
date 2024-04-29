@@ -37,6 +37,9 @@
 
 - Retrospectiva
 
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/291a35f1-92fa-47ce-b938-9359dd22927e)
+
+
 # Historias de usuario detalladas del Sprint 3
 
 - Detalle de las historias de usuario del Sprint 3  [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?epics=visible)
