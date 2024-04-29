@@ -10,6 +10,11 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/def677c7-3dc7-4d80-87db-63f28c953477)
 
 - Flujo de trabajo y estrategia de versionamiento  
+  - Web
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/d14e4cc5-8bbb-490c-8951-287ca9455a03)
+  - Movil
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/d7263e3a-5fff-4a24-98a5-d65fd1cd7fb8)
+
  
 # Escenarios de pruebas ejecutados
 
