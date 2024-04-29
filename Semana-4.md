@@ -1,4 +1,6 @@
-
+# Acceso avance implementación
+* Acceso web [url](http://sportapp-miso.s3-website-us-east-1.amazonaws.com/)
+* Apk Móvil [v.1.0.2](https://github.com/slozano95/sportapp_movil/releases/tag/v.1.0.2)
 
 
 
