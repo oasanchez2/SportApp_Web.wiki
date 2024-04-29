@@ -96,6 +96,8 @@ Los escenarios positivos cubren aspectos como:
   [Link](https://github.com/users/slozano95/projects/1)
 
 # Video con evidencias incluido funcionalidad 
+[Link](https://uniandes.voicethread.com/share/28126724/)
+
   
 
 
