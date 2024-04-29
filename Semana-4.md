@@ -68,9 +68,7 @@ Los escenarios positivos cubren aspectos como:
 
 * Documento con escenarios  de pruebas E2E siguiendo la estructura GIVE-THEN WHEN.
 
-[Link](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/[inventario-pruebas-exploratorias.xlsx](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=neI6dL)?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=neI6dL)
-
-[Link](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=SdtP46)
+[Documento con escenarios ](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=SdtP46)
 
 
 
