@@ -1,3 +1,7 @@
+
+
+
+
 # Evidencias de avance DevOps
 
 - Commits / pull request 
@@ -14,7 +18,7 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/d14e4cc5-8bbb-490c-8951-287ca9455a03)
   - Movil
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/d7263e3a-5fff-4a24-98a5-d65fd1cd7fb8)
-- Versionamiento Aplicativo
+# Versionamiento Aplicativo
   - Web
 ![WhatsApp Image 2024-04-28 at 20 40 29_4e7f2413](https://github.com/oasanchez2/SportApp_Web/assets/111309600/b6fc25cc-a456-47b1-b4ba-182721214c03)
 
