@@ -16,9 +16,21 @@
 # Evidencias de cierre sprint
 
 - Burndown chart 
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/e7b5c63d-85b8-4cae-a055-96560c2aed09)
+
 - Velocity chart
-- Value chart 
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/74ab8998-865b-4d30-aaf9-22d28033da3e)
+
+- Value chart
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/b6375c14-80f6-4bb5-b708-829843855946)
+ 
 - Release burndown chart
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/4f2163cf-2b6d-43af-9628-591839d46600)
+
 - Code coverage chart 
 - Retrospectiva
 
