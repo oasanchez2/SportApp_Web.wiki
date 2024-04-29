@@ -71,6 +71,8 @@ Los escenarios positivos cubren aspectos como:
 - Value chart
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/e3c9db3e-d8c1-44ee-9425-bd7beeaa9714)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/fb5fa6b0-fff1-4ff7-9f1b-6d5bafe332de)
+
  
 - Release burndown chart
 
