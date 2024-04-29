@@ -27,7 +27,7 @@ Integrantes del Equipo
 |Nombre | Enlace | 
 |---|---|
 |Visualización funcionalidades web|http://sportapp-miso.s3-website-us-east-1.amazonaws.com| 
-|Apk móvil|[v.1.02](https://github.com/slozano95/sportapp_movil/releases/tag/v.1.0.2)
+|Apk móvil|[v.1.0.2](https://github.com/slozano95/sportapp_movil/releases/tag/v.1.0.2)
 
 ## Contexto del Problema
 
