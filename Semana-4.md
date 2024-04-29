@@ -72,9 +72,9 @@ Los escenarios positivos cubren aspectos como:
 * La ejecución de las pruebas tomó un tiempo total de 47 segundos.
 * Las pruebas se ejecutaron en un navegador Electron 118 en modo headless (sin interfaz gráfica) y en un entorno de Node.js v20.9.0.
 
-* Documento con escenarios  de pruebas E2E siguiendo la estructura GIVE-THEN WHEN.
+[Documento con escenarios  de pruebas E2E siguiendo la estructura GIVE-THEN WHEN ](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=SdtP46)
 
-[Documento con escenarios ](https://uniandes-my.sharepoint.com/:x:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/inventario-pruebas-exploratorias.xlsx?d=w12b1da26b21946e69e33066070716d51&csf=1&web=1&e=SdtP46)
+[screenshots escenarios  de pruebas E2E](https://uniandes-my.sharepoint.com/:f:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%204/Anexos/escenarios_f004.cy.js?csf=1&web=1&e=fjw7GM)
 
 
 
