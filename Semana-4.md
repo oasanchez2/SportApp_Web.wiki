@@ -74,7 +74,7 @@ Los escenarios positivos cubren aspectos como:
  
 - Release burndown chart
 
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/4f2163cf-2b6d-43af-9628-591839d46600)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/69a2af90-522f-4c29-aa9f-b47ce2f9ad35)
 
 - Code coverage chart 
 
