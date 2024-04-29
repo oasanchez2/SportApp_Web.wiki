@@ -76,6 +76,9 @@ Los escenarios positivos cubren aspectos como:
 
 - Detalle de las historias de usuario del Sprint 3  [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog?epics=visible)
 
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/179c81f1-da51-4804-9e6e-a5307e575fb0)
+
+
 # Tablero del Proyecto
   [Link](https://github.com/users/slozano95/projects/1)
 
