@@ -22,22 +22,22 @@
 - Ejecución de pruebas  
 # Evidencias de avance semanal
 
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/b68dbe7f-67c3-4abd-addb-9a5240417e85)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/48bb8594-b089-4115-a5b9-f742fbafda18)
 
-
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/dc6564c1-979a-4cad-9d79-e97ec89bf1cd)
 
 - Burndown chart
 
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/0ff4ad12-6733-4a56-9f2c-3a5f4614cf2a)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/4174a44a-5145-400c-b8ff-be9976f3011e)
 
 - Velocity chart 
 
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/1a57f4a9-1fcc-4665-a538-40b4d1367322)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/e21d612e-2560-458c-a280-ccf6def25c9b)
+
 
 - Value chart  
 
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/a947b867-16bf-4450-b4be-0c70eba31295)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/ea7b44c8-5150-4bc9-882e-c412f41c9ca7)
+
 
 # Tablero del Proyecto 
   [Link](https://github.com/users/slozano95/projects/1/views/1)
