@@ -15,6 +15,6 @@
 - Burndown chart
 - Velocity chart 
 - Value chart  
-- Tablero del Proyecto 
+# Tablero del Proyecto 
   [Link](https://github.com/users/slozano95/projects/1/views/1)
-- Video con evidencias
+# Video con evidencias
