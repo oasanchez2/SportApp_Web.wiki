@@ -9,9 +9,11 @@
 
 - Commits / pullrequest
   - Web
-  - Movil
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/7614b55c-56af-457b-ab1c-9ff38b81e254)
+
 - Flujo de trabajo y estrategia de versionamiento
   - Web
+
   - Movil
 - Ejecución de pruebas  
 # Evidencias de avance semanal
