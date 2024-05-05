@@ -4,6 +4,8 @@
   - Movil
 
 - Sprint Backlog y asignación por integrante [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2/backlog)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/4c12e753-ba58-4a82-87d3-2777dfdca81f)
+
 - Commits / pullrequest
   - Web
   - Movil
