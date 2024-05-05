@@ -15,10 +15,10 @@
   - Movil
 - Ejecución de pruebas  
 # Evidencias de avance semanal
-- 11111111111
+
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/b68dbe7f-67c3-4abd-addb-9a5240417e85)
 
-- 11111111111
+
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/dc6564c1-979a-4cad-9d79-e97ec89bf1cd)
 
 - Burndown chart
