@@ -13,8 +13,12 @@
 
 - Flujo de trabajo y estrategia de versionamiento
   - Web
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/e83733a9-3ae1-4832-aa6d-b3d1b9bdf0a3)
 
   - Movil
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/edeb8b4d-fc17-4482-acdd-a624e1ac38ca)
+
 - Ejecución de pruebas  
 # Evidencias de avance semanal
 
