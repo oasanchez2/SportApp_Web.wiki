@@ -15,9 +15,24 @@
   - Movil
 - Ejecución de pruebas  
 # Evidencias de avance semanal
+- 11111111111
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/b68dbe7f-67c3-4abd-addb-9a5240417e85)
+
+- 11111111111
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/dc6564c1-979a-4cad-9d79-e97ec89bf1cd)
+
 - Burndown chart
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/0ff4ad12-6733-4a56-9f2c-3a5f4614cf2a)
+
 - Velocity chart 
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/1a57f4a9-1fcc-4665-a538-40b4d1367322)
+
 - Value chart  
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/a947b867-16bf-4450-b4be-0c70eba31295)
+
 # Tablero del Proyecto 
   [Link](https://github.com/users/slozano95/projects/1/views/1)
 # Video con evidencias
