@@ -42,3 +42,4 @@
 # Tablero del Proyecto 
   [Link](https://github.com/users/slozano95/projects/1/views/1)
 # Video con evidencias
+[Link](https://uniandes.voicethread.com/myvoice/thread/28167572)
