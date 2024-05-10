@@ -1,4 +1,14 @@
-## Pruebas de regresión visual
+## PRUEBAS DE REGRESIÓN VISUAL
+	
+|**Aplicación bajo pruebas (APB)**| _SportApp web_                                              |
+|---------------------------------|-------------------------------------------------------------|
+|**Versión/Hash commit**          | commit 4f18d90f87757b5240072a438c5f5bb0111a2252 (14/04/2024)|
+|                                 | Sprint 1 vs Sprint 2                                        |
+|                                 | commit 25f929ca7b00c01725d056948e0a0c299e4b6446 (28/04/2024)|
+|**Ambiente de pruebas**	  | App Version: 1.0.0                                          |
+|				  | OS Edition: Windows 11 Home                                 |
+|				  | OS Version: 23H2                                            |
+|				  | Browser: Google Chrome 123.0.6312.124                       |
 
 # Resemble.js
 
