@@ -53,7 +53,7 @@ En la terminal ejercutar:
 **node index.js**
 
 Ubicación del código de las pruebas:
-Código fuente: resemble.js 
+Código fuente: [Proyecto_VTR_web]([Link](https://github.com/oasanchez2/SportApp_Web/actions/workflows/deploy.yml))
 
 
 
