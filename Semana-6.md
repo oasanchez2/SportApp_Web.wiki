@@ -28,6 +28,36 @@ Tecnología
  ┗
 ```
 
+## Instalación y Configuraciones
+
+Para esto, abra una terminal en su máquina y ubíquese en un directorio donde vaya a ubicar el proyecto con el comando _**cd <ruta>**_
+Cree un subdirectorio vacío con el comando _**mkdir <nombre>**_ y ubíquese en él.
+
+ cree un proyecto con el comando _**npm init**_
+
+En este directorio del proyecto debe crear un archivo llamado _**index.js**_ que contendrá el código fuente para realizar la prueba de regresión visual y un archivo _**config.json**_ que le permitirá establecer los parámetros requeridos para la prueba.
+
+### Instalar las dependencias
+
+Para instalar Playwright, ejecute el siguiente comando:
+
+_**npm install playwright**_
+
+Para instalar Resemble.js ejecute el siguiente comando:
+
+_**npm install resemblejs**_
+
+### Manejar los archivos de prueba
+
+En la terminal ejercutar:
+**node index.js**
+
+Ubicación del código de las pruebas:
+Código fuente: resemble.js 
+
+
+
+
 
 
 
