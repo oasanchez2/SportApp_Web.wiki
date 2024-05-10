@@ -53,7 +53,7 @@ En la terminal ejercutar:
 **node index.js**
 
 Ubicación del código de las pruebas:
-Código fuente: ([Proyecto_VTR_web](https://uniandes-my.sharepoint.com/:u:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%206/Pruebas_VTR_web/resemble.rar?csf=1&web=1&e=ArWZL2))
+[Proyecto_VTR_web](https://uniandes-my.sharepoint.com/:u:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%206/Pruebas_VTR_web/resemble.rar?csf=1&web=1&e=ArWZL2)
 
 
 
