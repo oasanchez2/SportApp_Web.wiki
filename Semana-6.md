@@ -55,13 +55,15 @@ En la terminal ejercutar:
 Ubicación del código de las pruebas:
 [Proyecto_VTR_web](https://uniandes-my.sharepoint.com/:u:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%206/Pruebas_VTR_web/resemble.rar?csf=1&web=1&e=ArWZL2)
 
-Entrenamiento:
+Resultados VTR, Funcionalidad Entrenamiento:
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/8412ed75-ceb5-44e2-b1b6-2f8ce1bb7359)
 
 Comparación:
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/eb96e75e-b211-499b-b0c1-d6770bea9775)
+
+[Informe resultados](https://uniandes-my.sharepoint.com/:u:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%206/Pruebas_VTR_web/report.html?csf=1&web=1&e=ft7Y56)
 
 
 
