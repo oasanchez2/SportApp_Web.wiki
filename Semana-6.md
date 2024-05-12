@@ -1,3 +1,22 @@
+## Avance en el ambiente de trabajo DevOps
+- Commits / pull request
+
+- Flujo de trabajo y estrategia de versionamiento
+
+- Ejecución de pruebas
+
+## Evidencias de avance semanal
+
+- Burndown chart
+
+- Velocity chart
+
+- Value chart
+
+- Tablero del Proyecto
+
+- Video con evidencias
+
 ## PRUEBAS DE REGRESIÓN VISUAL
 	
 |**Aplicación bajo pruebas (APB)**| _SportApp web_                                              |
