@@ -11,8 +11,12 @@
 - Flujo de trabajo y estrategia de versionamiento
   - Web [Link](https://github.com/slozano95/sportapp_movil/actions) 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/02f1a2e8-41ab-43d6-9867-864967848d41)
+![WhatsApp Image 2024-05-12 at 19 48 19_1375a146](https://github.com/oasanchez2/SportApp_Web/assets/111309600/b2e1990b-3be7-4d69-b542-2d573fab920d)
+
   - Movil [Link](https://github.com/oasanchez2/SportApp_Web/actions) 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/89b8a92c-9aa2-4c5d-88e9-41eaebaf98ab)
+![WhatsApp Image 2024-05-12 at 19 50 08_91de90d8](https://github.com/oasanchez2/SportApp_Web/assets/111309600/166cad36-9c0d-422e-8512-c25b0101d777)
+
 
 - Sprint Backlog y asignación por integrante [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/7230e6b4-4d88-46f0-a01a-a97aa5c85e7a)
