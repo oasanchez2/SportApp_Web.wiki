@@ -104,6 +104,9 @@ Comparación:
 
 - Velocity chart
 
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/92c98db7-da05-46b6-b0fd-8112d6e66ac1)
+
+
 - Value chart
 
 - Tablero del Proyecto
