@@ -99,6 +99,9 @@ Comparación:
 
 - Burndown chart
 
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/f6719455-9ae5-4d13-9c01-293c5c26ffae)
+
+
 - Velocity chart
 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/5d2e8c00-6138-4e05-aa08-4f22421eb8ee)
