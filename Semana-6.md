@@ -1,10 +1,23 @@
 ## Avance en el ambiente de trabajo DevOps
 - Commits / pull request
   - Web
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/0b878461-fbea-4629-9dc7-17f870f52d7b)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/4188caf2-7f30-457d-8e2d-c3941e2d1bab)
+
   - Movil
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/5eab46d7-f11a-4a0a-9263-e133c5073846)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/05ae8805-50d2-424c-9f38-63f7590cf90c)
+
 - Flujo de trabajo y estrategia de versionamiento
   - Web
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/02f1a2e8-41ab-43d6-9867-864967848d41)
   - Movil
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/89b8a92c-9aa2-4c5d-88e9-41eaebaf98ab)
+
+- 
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/7230e6b4-4d88-46f0-a01a-a97aa5c85e7a)
+
+
 - Ejecución de pruebas
 # PRUEBAS DE REGRESIÓN VISUAL
 	
@@ -83,29 +96,11 @@ Comparación:
 
 [Informe resultados](https://uniandes-my.sharepoint.com/:u:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%206/Pruebas_VTR_web/report.html?csf=1&web=1&e=ft7Y56)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Evidencias de avance semanal
 
 - Burndown chart
 
 - Velocity chart
-
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/92c98db7-da05-46b6-b0fd-8112d6e66ac1)
-
 
 - Value chart
 
