@@ -109,7 +109,7 @@ Comparación:
 
 - Value chart
 
-![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/a16ab247-0cae-4a14-9e42-04ab79556975)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/a254b029-5f9c-432a-9c26-5564c01a77fc)
 
 
 - Tablero del Proyecto
