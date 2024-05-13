@@ -14,9 +14,8 @@
   - Movil
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/89b8a92c-9aa2-4c5d-88e9-41eaebaf98ab)
 
-- 
+- Sprint Backlog y asignación por integrante [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/7230e6b4-4d88-46f0-a01a-a97aa5c85e7a)
-
 
 - Ejecución de pruebas
 # PRUEBAS DE REGRESIÓN VISUAL
