@@ -1,17 +1,17 @@
 ## Avance en el ambiente de trabajo DevOps
 - Commits / pull request
-  - Web
+  - Web [Link](https://github.com/oasanchez2/SportApp_Web/pulls?q=is%3Apr+is%3Aclosed)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/0b878461-fbea-4629-9dc7-17f870f52d7b)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/4188caf2-7f30-457d-8e2d-c3941e2d1bab)
 
-  - Movil
+  - Movil [Link](https://github.com/slozano95/sportapp_movil/pulls?q=is%3Apr+is%3Aclosed)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/5eab46d7-f11a-4a0a-9263-e133c5073846)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/05ae8805-50d2-424c-9f38-63f7590cf90c)
 
 - Flujo de trabajo y estrategia de versionamiento
-  - Web
+  - Web [Link](https://github.com/slozano95/sportapp_movil/actions) 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/02f1a2e8-41ab-43d6-9867-864967848d41)
-  - Movil
+  - Movil [Link](https://github.com/oasanchez2/SportApp_Web/actions) 
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/89b8a92c-9aa2-4c5d-88e9-41eaebaf98ab)
 
 - Sprint Backlog y asignación por integrante [Link](https://uniandes-ltbeltranr1.atlassian.net/jira/software/c/projects/GRAD/boards/2)
