@@ -112,6 +112,6 @@ Comparación:
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/a254b029-5f9c-432a-9c26-5564c01a77fc)
 
 
-- Tablero del Proyecto
+- Tablero del Proyecto [Link](https://github.com/users/slozano95/projects/1/views/1)
 
 - Video con evidencias
