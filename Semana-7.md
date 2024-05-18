@@ -1,11 +1,22 @@
 ## Evidencias de avance DevOps
 
 - Commits / pull request
+  - Web [Link](https://github.com/oasanchez2/SportApp_Web/pulls?q=is%3Apr+is%3Aclosed)    
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/ea6cb032-6572-49d9-aa6e-190a5168fbc9)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/3fac8fdf-9e7d-4eb9-8a74-9514138e6d56)
+  - Movil [Link](https://github.com/slozano95/sportapp_movil/pulls?q=is%3Apr+is%3Aclo)
+     Falta Imagenes
+
 - Flujo de trabajo y estrategia de versionamiento
+  - Web [Link](https://github.com/oasanchez2/SportApp_Web/actions)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/ae2053ae-a27d-44a7-9c1d-10c1fcbe5f60)
+   Falta Imagenes
+
+  - Movil [Link](https://github.com/slozano95/sportapp_movil/actions)
+
 - Ejecución de pruebas
 
 ## Evidencias de cierre sprint
-
 - Burndown chart
 - Velocity chart
 - Value chart
@@ -18,5 +29,4 @@
 - Instructivo de usuario para el uso del producto
 
 # Tablero del Proyecto
-
-Video con evidencias incluido funcionalidad
+- Video con evidencias incluido funcionalidad
