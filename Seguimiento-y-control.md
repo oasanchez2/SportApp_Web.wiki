@@ -6,7 +6,7 @@
 |Nombre rama   |Propósito   |
 |---|---|
 | Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
-|Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |
+|develop| En esta rama se integran los cambios desarrollados en cada feature. |
 |Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
 
 ### Flujo
