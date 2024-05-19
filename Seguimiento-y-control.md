@@ -11,7 +11,8 @@
 
 ### Flujo
 ---
-![flow](https://user-images.githubusercontent.com/111300300/218368705-8aacd85f-147f-40d6-a145-6bf056dfcb1b.jpg)
+
+<img width="765" alt="Dibujo2" src="https://github.com/oasanchez2/SportApp_Web/assets/98714523/c51e2d90-d538-480e-bb29-ca5ef0a62547">
 
   
 ### Acuerdos
