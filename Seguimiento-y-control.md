@@ -5,8 +5,7 @@
   
 |Nombre rama   |Propósito   |
 |---|---|
-|Master / Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
-|Release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí­ se pueden realizar ajustes menores a la funcionalidad, pruebas o documentaciÃ³n de cÃ³digo.   |
+| Main   | Esta rama contiene el paquete de funcionalidades entregadas al cliente.   |
 |Desarrollo   | En esta rama se integran los cambios desarrollados en cada feature. |
 |Features   | Cada rama feature contiene la implementación de una funcionalidad o historia de usuario. |
 
