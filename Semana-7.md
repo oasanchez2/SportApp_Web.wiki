@@ -28,8 +28,8 @@
 - Retrospectiva 
 
 ## Documentación del producto final
-- Documentación técnica del producto
-- Instructivo de usuario para el uso del producto
+- Documentación técnica del producto [Link](https://uniandes-my.sharepoint.com/:w:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%207/Documentaci%C3%B3n_t%C3%A9cnica_grupo12.docx?d=w301c20fed31a4c45a18b901b645d3889&csf=1&web=1&e=gFvKUH)
+- Instructivo de usuario para el uso del producto [Link](https://uniandes-my.sharepoint.com/:p:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%207/Instructivo%20de%20Usuario.pptx?d=w25ff0503d8584829ba0ffe19a12cdd11&csf=1&web=1&e=A053Gz)
 
 # Tablero del Proyecto
 - Video con evidencias incluido funcionalidad
