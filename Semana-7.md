@@ -27,7 +27,7 @@
 - Value chart
 - Release burndown chart
 - Code coverage chart
-- Retrospectiva 
+- Retrospectiva [Link](https://miro.com/app/board/uXjVMQxv1EE=/)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/01edf862-b1de-41e6-86b3-dad7aeeda021)
 
 ## Documentación del producto final
