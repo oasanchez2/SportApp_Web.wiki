@@ -17,8 +17,9 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/8dc33f31-070e-49a9-ab22-16352d949126)
 
 
-- Ejecución de pruebas
- [Link](https://uniandes-my.sharepoint.com/:w:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%207/Evidencia%20ASR.docx?d=wffbf4ea5817646efa3438103d50f7f63&csf=1&web=1&e=r4cg1r)
+- Ejecución de pruebas[Link](https://uniandes-my.sharepoint.com/:w:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%207/Evidencia%20ASR.docx?d=wffbf4ea5817646efa3438103d50f7f63&csf=1&web=1&e=r4cg1r)
+  - Pruebas VTR [Link](https://github.com/oasanchez2/SportApp_Web/wiki/Semana-6#resemblejs) 
+
 ## Evidencias de cierre sprint
 - Burndown chart
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/b2d8a688-bd79-44cc-bcee-df7238981af2)
