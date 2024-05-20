@@ -12,9 +12,10 @@
 - Flujo de trabajo y estrategia de versionamiento
   - Web [Link](https://github.com/oasanchez2/SportApp_Web/actions)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/ae2053ae-a27d-44a7-9c1d-10c1fcbe5f60)
-   Falta Imagenes
-
+  
   - Movil [Link](https://github.com/slozano95/sportapp_movil/actions)
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/8dc33f31-070e-49a9-ab22-16352d949126)
+
 
 - Ejecución de pruebas
 
