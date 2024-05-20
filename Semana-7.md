@@ -28,6 +28,7 @@
 - Release burndown chart
 - Code coverage chart
 - Retrospectiva 
+![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/01edf862-b1de-41e6-86b3-dad7aeeda021)
 
 ## Documentación del producto final
 - Documentación técnica del producto [Link](https://uniandes-my.sharepoint.com/:w:/r/personal/oa_sanchez2_uniandes_edu_co/Documents/Proyecto%20Final%202/Semana%207/Documentaci%C3%B3n_t%C3%A9cnica_grupo12.docx?d=w301c20fed31a4c45a18b901b645d3889&csf=1&web=1&e=gFvKUH)
