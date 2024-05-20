@@ -24,9 +24,17 @@
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/b2d8a688-bd79-44cc-bcee-df7238981af2)
 
 - Velocity chart
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/f42e4e50-2142-47ec-95e6-8dcc9fab7b11)
+
+
 - Value chart
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/e012ed97-3995-48a6-80fa-9a8d7f922337)
+
 - Release burndown chart
-- Code coverage chart
+
+![image](https://github.com/oasanchez2/SportApp_Web/assets/98714523/4172f106-1889-43fe-8c35-e6bb082302f1)
+
 - Retrospectiva [Link](https://miro.com/app/board/uXjVMQxv1EE=/)
 ![image](https://github.com/oasanchez2/SportApp_Web/assets/111309600/01edf862-b1de-41e6-86b3-dad7aeeda021)
 
