@@ -28,7 +28,7 @@ Integrantes del Equipo
 |Nombre | Enlace | 
 |---|---|
 |Visualización funcionalidades web|https://d1kue2amric4ij.cloudfront.net| 
-|Apk móvil|[v.1.0.2](https://github.com/slozano95/sportapp_movil/releases/tag/v.1.1.0)
+|Apk móvil|[v.1.1.0](https://github.com/slozano95/sportapp_movil/releases/tag/v.1.1.0)
 
 ## Contexto del Problema
 
