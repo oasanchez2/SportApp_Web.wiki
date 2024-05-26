@@ -5,4 +5,8 @@
 
 Se realizo el cierre del sprint 3 y las historias que no se lograron ejecutar en los 3 sprint pasaron al backlog del producto.
 
-## Video Final
+## Video Final Youtube
+[https://www.youtube.com/watch?v=6fnFZiKoLaQ](Presentación final)
+
+## Video Final VoiceThread
+[https://uniandes.voicethread.com/myvoice/thread/28300265](Presentación final)
